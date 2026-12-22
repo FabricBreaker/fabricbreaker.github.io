@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#304fff" d="M1 10 18 1l17 9-17 9zM1 16l17 9 17-9v6L18 31 1 22z"/><path fill="#111c37" d="m1 26 17 9 17-9-17 5z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="41 57 600 600">
+  <title>FabricBreaker Inlay</title>
+  <g fill="#101c36">
+    <path d="M57 331v37l102 69v-21l17-11z"/>
+    <path d="M167 431v34l86 60 10-26z"/>
+    <path d="M270 537l52 37 153-103v-33L322 530l-38-18z"/>
+    <path d="M484 408l1 41 140-94v-42l-136 81z"/>
+  </g>
+  <g fill="#304fff">
+    <path d="M210 232l142-93 93 58-95 60 29 31-45 27z"/>
+    <path d="M57 331l139-91 118 78-143 94z"/>
+    <path d="M167 431l126-83 53 34-67 49 10 18-26 50z"/>
+    <path d="M284 512l46-60-10-15 75-47 80 48-153 101z"/>
+    <path d="M387 257l75-48 163 104-141 97-71-44 70-29z"/>
+  </g>
+  <path fill="#ff572d" d="M329 342l61-42 58 40-62 41z"/>
+</svg>
