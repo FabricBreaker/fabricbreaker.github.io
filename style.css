@@ -58,5 +58,6 @@ footer { border-top: 1px solid #dce1ec; padding: 26px 0; color: #52617b; font-si
   figure { width: min(100%, 460px); margin: auto; }
   p { font-size: 16px; }
   .brand { height: 68px; font-size: 20px; }
+  .brand img { width: 50px; height: 50px; }
   .labels { font-size: 15px; }
 }
